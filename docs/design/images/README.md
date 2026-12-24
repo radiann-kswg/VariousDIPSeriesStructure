@@ -12,9 +12,10 @@
 | `repo_map.png` | VarMap | `parts/` が型番から `families/`（トランジスタレベル）と `patterns/`（ブロックレベル）へ案内する。論理 IC と同じ構造は 7400SeriesStructure、ピン配置などは VariousDIPSeriesCollection | `README.md` 冒頭、`docs/DECISIONS.md` V2〜V4・V6 |
 | `output_forms.png` | VarOutputs | 出力の形と外のつなぎ方。引くだけ（ULN2003A・LM393）、出す側と引く側（LM358）、正と負に振る（MC1488）。要点だけの略図 | `families/` の各 README |
 | `reading_guide.png` | VarReading | 回路図の記号と約束 9 つと、読む順番 | `families/` と `patterns/` の各 README |
+| `index_marks.png` | VarMarks | 型番の索引の欄の読み分け。「この資料」がある（確かめた）、「入口（未照合）」だけがある（未照合）、どちらも空（案内なし）。3 行は索引からの例 | `parts/README.md` |
+| `figure_pipeline.png` | VarPipeline | 図の定義とシンボルから `.kicad_sch` と SVG を作り、`verify_logic.py` で確かめる流れ。比べるのは、トランジスタの図の接続、ブロックの図の動作、ERC | `scripts/`、`AGENTS.md` |
 
-
-書き出し: 2026-12-24。
+書き出し: 2026-12-24（`index_marks.png`・`figure_pipeline.png` は 2026-12-25）。
 
 ## 図の約束
 
