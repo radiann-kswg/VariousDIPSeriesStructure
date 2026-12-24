@@ -42,8 +42,8 @@ V3・V6〜V8 は 2026-12-24 に Claude が決めた作業上の規則で、変�
 | Z80 周辺（Z8441・Z84C20・Z84C30）・ENC28J60 | ブロック図の範囲で扱うかを決めるところから |
 | CMOS のタイマー（TLC555・556） | バイポーラ品との違い。未照合 |
 | Collection に機能の記載が無い 9 型番 | Collection 側の資料の確認が先 |
-| 概要の図 | README の概要図（Claude Design）は未作成 |
 
 ## 進み具合
 
 - 2026-12-24: 新設。K155SeriesStructure の生成器と照合を写し、PNP・ショットキークランプ付き NPN・電流源・コンパレータ・3 ステート・ラッチの記号と、コンパレータの模擬、バスの衝突判定を足した。7 図すべてが `scripts/verify_logic.py` で 0 failure。
+- 2026-12-24: README の概要の図 3 枚を Claude Design で作り、`docs/design/images/` に入れた。編集元と図の約束は [`docs/design/images/README.md`](design/images/README.md)。

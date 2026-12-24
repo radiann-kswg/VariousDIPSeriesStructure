@@ -45,6 +45,7 @@ scripts/figures_gates.py  ブロック・ゲートレベルの図の定義と、
 scripts/export_svg.py   全 .kicad_sch → svg/ を再生成
 scripts/verify_logic.py 生成した図が意図どおりの回路かを検証（論理の模擬・接続照合・ERC）
 docs/DECISIONS.md       設計上の決定事項と残りの範囲（変えるときはここを更新）
+docs/design/images/     README の概要の図（PNG）。回路の図ではなく、Claude Design で作図して書き出す。下の「図（KiCAD）のルール」の対象外
 ```
 
 `families/` のディレクトリ名は `bipolar_comparator` のように、回路の種類を英小文字で書く。メーカー名や型番は付けない。`scripts/` と `lib/` は K155SeriesStructure から写したもの（2026-12-24。元は 4000・7400SeriesStructure）。生成器を直すときはこのリポジトリの写しを直し、元へ戻すかはその都度決める。

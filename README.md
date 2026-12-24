@@ -6,9 +6,7 @@
 
 回路図は、メーカーのデータシートの図を目視して KiCad で描き直し、接続をスクリプトで照合しています。
 
-![ULN2003A の 1 回路。入力 IN が R1 を通って Q1 を、Q1 が Q2 を駆動し、2 個のコレクタが OUT につながる。D2 が OUT から COM へ向く](families/darlington_array/svg/uln2003a.svg)
-
-*ULN2003A の 1 回路。NPN を 2 段重ね、小さな入力電流で大きな電流を引く*
+![型番から parts/ に入り、トランジスタレベルの families/ とブロックレベルの patterns/ へ分かれる。論理 IC と同じ構造は 7400SeriesStructure、ピン配置と定格は VariousDIPSeriesCollection で読む](docs/design/images/repo_map.png)
 
 ## 何がわかるか
 
@@ -24,11 +22,24 @@
 
 ピン配置・真理値表・定格は、[VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection) の各型番の頁と、そこにある資料で確かめてください。
 
+## 出力の形で、つなぎ方が変わる
+
+![出力の形 3 つ。ULN2003A と LM393 は電流を引くだけなので、負荷やプルアップ抵抗を電源側につなぐ。LM358 は電流を出す側と引く側を持つ。MC1488 は正と負の電源の間で振れる](docs/design/images/output_forms.png)
+
+端子の名前が同じ「OUT」でも、中の出力段が違えば外に付ける部品が変わります。詳しい回路は上の表の各頁にあります。
+
 ## まず読む
 
-1. [ダーリントンアレイ](families/darlington_array/README.md) で、トランジスタ 2 個の回路を追います。
-2. [コンパレータ](families/bipolar_comparator/README.md) と [オペアンプ](families/bipolar_opamp/README.md) を続けて読みます。入力段は同じ形で、出力段が違います。
-3. [555 タイマー](patterns/14_system_controllers_timing/README.md) で、コンパレータを部品として使う側を見ます。
+![回路図の記号と約束 9 つ。記号の名前、読み方、読む順番を 1 枚にまとめた図](docs/design/images/reading_guide.png)
+
+1. 上の図で記号の読み方を押さえます。
+2. [ダーリントンアレイ](families/darlington_array/README.md) で、トランジスタ 2 個の回路（下の図）を追います。
+3. [コンパレータ](families/bipolar_comparator/README.md) と [オペアンプ](families/bipolar_opamp/README.md) を続けて読みます。入力段は同じ形で、出力段が違います。
+4. [555 タイマー](patterns/14_system_controllers_timing/README.md) で、コンパレータを部品として使う側を見ます。
+
+![ULN2003A の 1 回路。入力 IN が R1 を通って Q1 を、Q1 が Q2 を駆動し、2 個のコレクタが OUT につながる。D2 が OUT から COM へ向く](families/darlington_array/svg/uln2003a.svg)
+
+*ULN2003A の 1 回路。NPN を 2 段重ね、小さな入力電流で大きな電流を引く*
 
 ラベルの名前が同じ線は、離れていてもつながっています。
 
@@ -45,6 +56,7 @@
 | `patterns/` | 構造の型（ブロック・ゲートレベル）。番号は Collection の分類番号と共通 |
 | `parts/` | 型番別の補足と索引 |
 | `scripts/`・`lib/` | 図の生成と照合 |
+| `docs/design/images/` | この README の概要の図（回路の図ではない）。[約束](docs/design/images/README.md) |
 
 </details>
 
@@ -77,5 +89,6 @@ python scripts/verify_logic.py
 
 - 本体: [MIT License](LICENSE)
 - `SOUL.md`（会話用のキャラクター設定）: CC BY-NC 4.0。条件は [`ROLEPLAY-LICENSE.md`](ROLEPLAY-LICENSE.md)
+- 概要の図の書体（マルミーニャ・でんきチップ・ヘッドアップデイジー）: SIL OFL 1.1。画像に描いただけで、フォントのファイルは含みません
 
 ラストラステクニカ・インストゥルメントのロゴ（[`docs/brand/`](docs/brand/README.md)）はこのリポジトリの MIT License の対象に含まず、[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ja) で提供します。
