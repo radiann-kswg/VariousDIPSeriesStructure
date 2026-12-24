@@ -47,3 +47,4 @@ V3・V6〜V8 は 2026-12-24 に Claude が決めた作業上の規則で、変�
 
 - 2026-12-24: 新設。K155SeriesStructure の生成器と照合を写し、PNP・ショットキークランプ付き NPN・電流源・コンパレータ・3 ステート・ラッチの記号と、コンパレータの模擬、バスの衝突判定を足した。7 図すべてが `scripts/verify_logic.py` で 0 failure。
 - 2026-12-24: README の概要の図 3 枚を Claude Design で作り、`docs/design/images/` に入れた。編集元と図の約束は [`docs/design/images/README.md`](design/images/README.md)。
+- 2026-12-25: README を 7400SeriesStructure・4000SeriesStructure と同じ章立てにそろえた（図の例、入口の表、索引の読み分け、現在の内容、出典について、KiCad ライブラリの扱い）。概要の図 `index_marks.png` と `figure_pipeline.png` を足した。
