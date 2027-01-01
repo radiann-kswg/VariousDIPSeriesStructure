@@ -171,6 +171,8 @@ KiCad 10 の `kicad-cli` と、KiCad 同梱の `Device`・`power` シンボル�
 <summary><b>ほかの資料との関係</b>　型番の資料と、ほかのシリーズの構造</summary>
 
 - [VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection) … 型番の資料。このリポジトリを `structures/` のサブモジュールとして持ちます。
+- [MCPAndAnalogDIPSeriesStructure](https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesStructure) … アナログ信号用 DIP IC の構造。`seriesMCPAndAnalog/` のサブモジュールです。
+- [MemoryDIPSeriesStructure](https://github.com/radiann-kswg/MemoryDIPSeriesStructure) … 記憶器 DIP IC の構造。`seriesMemory/` のサブモジュールです。
 - [7400SeriesStructure](https://github.com/radiann-kswg/7400SeriesStructure) … 74 系の構造。ラッチやデコーダなどの一般論はこちらです。
 - [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure) … CMOS 4000 シリーズの構造。
 - [K155SeriesStructure](https://github.com/radiann-kswg/K155SeriesStructure) … キリル型番 TTL の構造。

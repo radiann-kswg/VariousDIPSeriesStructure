@@ -12,6 +12,7 @@
 | V6 | `patterns/` の番号は Collection の分類番号（12 メモリ、14 タイマー・システム制御など）を使う。論理 IC と同じ一般論は 7400SeriesStructure を参照する |
 | V7 | 図は、メーカーの資料に回路図かブロック図があるものだけ描く。図の番号・値は資料に合わせ、独自に展開した部分と省いた部分は明記する |
 | V8 | 資料で確かめていない型番（同じ機能の別型番、4 回路品、CMOS 版など）は、索引で「入口」として案内し「未照合」と書く |
+| V9 | アナログ信号用と記憶器の構造資料 [MCPAndAnalogDIPSeriesStructure](https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesStructure)・[MemoryDIPSeriesStructure](https://github.com/radiann-kswg/MemoryDIPSeriesStructure) を、`seriesMCPAndAnalog/`・`seriesMemory/` のサブモジュールとして持つ（2027-01-01 所有者の決定。名前は Claude が Collection 側に合わせた）。7400SeriesStructure も同じ 2 件を持ち、参照先のコミットは両方でそろえる。既存の図と頁は移さず、サブモジュールの中では編集しない。V4（Collection を持たない）は変わらない |
 
 V3・V6〜V8 は 2026-12-24 に Claude が決めた作業上の規則で、変更できる。
 
