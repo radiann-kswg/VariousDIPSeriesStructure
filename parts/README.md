@@ -1,25 +1,27 @@
 # parts — 型番別の補足
 
-[VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection) が収録する全 70 型番から、読む頁を引く表。
+[VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection) の 61 型番と、そこから [MemoryDIPSeriesCollection](https://github.com/radiann-kswg/MemoryDIPSeriesCollection) へ移した記憶器の 9 型番の、合わせて 70 型番から、読む頁を引く表。
 
 - **型番** は Collection の頁（メーカー資料と外形の照合状況）へのリンク。
 - **この資料** は、メーカーの資料で回路図かブロック図を確かめた型番だけにある。
 - **入口** は、機能が近い型番の図。仕組みを読む手がかりで、その型番の中の回路が同じことは確かめていない（未照合）。
 
-機能名は Collection のマスター（2026-12-24、`c7a3bd6`）から写した。
+機能名は Collection のマスター（2026-12-24、`c7a3bd6`）から写した。27C128 と 27C512 は MemoryDIPSeriesCollection（2027-01-01）から写した。
 
 ## 12 メモリ
 
 | 型番 | 機能 | この資料 | 入口（未照合） |
 |---|---|---|---|
 | [6116](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/6116/6116.md) | 2K語 × 8ビットの非同期SRAM | — | [SRAM の行と列](../patterns/12_memory_storage/README.md) |
-| [6264](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/6264/6264.md) | 8K語 × 8ビットのスタティックRAM（64 Kbit） | — | [SRAM の行と列](../patterns/12_memory_storage/README.md) |
-| [62256](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/62256/62256.md) | 32K語 × 8ビットのスタティックRAM（256 Kbit） | [62256](62256.md) | — |
-| [27C010](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/27C010/27C010.md) | 128K語 × 8ビットのOTP EPROM | — | — |
-| [27C020](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/27C020/27C020.md) | 256K語 × 8ビットのOTP EPROM | — | — |
-| [27C040](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/27C040/27C040.md) | 512K語 × 8ビットのOTP EPROM | — | — |
-| [27C080](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/27C080/27C080.md) | 1M語 × 8ビットのOTP EPROM | — | — |
-| [27C256](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/27C256/27C256.md) | 32K語 × 8ビットのOTP EPROM | — | — |
+| [6264](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/6264/6264.md) | 8K語 × 8ビットのスタティックRAM（64 Kbit） | — | [SRAM の行と列](../patterns/12_memory_storage/README.md) |
+| [62256](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/62256/62256.md) | 32K語 × 8ビットのスタティックRAM（256 Kbit） | [62256](62256.md) | — |
+| [27C010](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C010/27C010.md) | 128K語 × 8ビットのOTP EPROM | — | — |
+| [27C020](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C020/27C020.md) | 256K語 × 8ビットのOTP EPROM | — | — |
+| [27C040](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C040/27C040.md) | 512K語 × 8ビットのOTP EPROM | — | — |
+| [27C080](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C080/27C080.md) | 1M語 × 8ビットのOTP EPROM | — | — |
+| [27C128](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C128/27C128.md) | 16K語 × 8ビットのEPROM（128 Kbit） | — | — |
+| [27C256](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C256/27C256.md) | 32K語 × 8ビットのOTP EPROM | — | — |
+| [27C512](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C512/27C512.md) | 64K語 × 8ビットのOTP EPROM（512 Kbit） | — | — |
 | [HM65728B](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/HM65728B/HM65728B.md) | 2K語 × 8ビットのスタティックRAM | — | [SRAM の行と列](../patterns/12_memory_storage/README.md) |
 
 ## 14 タイマー・システム制御
@@ -93,4 +95,4 @@
 
 Collection のマスターに分類と機能の記載がまだ無い。
 
-[27C128](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/27C128/27C128.md)・[27C512](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/27C512/27C512.md)・[LB1060AB](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/LB1060AB/LB1060AB.md)・[LM1207](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/LM1207/LM1207.md)・[M50442](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/M50442/M50442.md)・[M51387](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/M51387/M51387.md)・[TA13935A](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/TA13935A/TA13935A.md)・[TMP47C634](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/TMP47C634/TMP47C634.md)・[TMS3477](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/TMS3477/TMS3477.md)
+[LB1060AB](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/LB1060AB/LB1060AB.md)・[LM1207](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/LM1207/LM1207.md)・[M50442](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/M50442/M50442.md)・[M51387](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/M51387/M51387.md)・[TA13935A](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/TA13935A/TA13935A.md)・[TMP47C634](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/TMP47C634/TMP47C634.md)・[TMS3477](https://github.com/radiann-kswg/VariousDIPSeriesCollection/blob/main/usage/parts/TMS3477/TMS3477.md)
